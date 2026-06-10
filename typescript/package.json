@@ -1,0 +1,16 @@
+{
+  "name": "shiproute-typescript",
+  "version": "1.0.0",
+  "description": "ShipRoute freight routing engine — TypeScript implementation",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "ts-node src/index.ts"
+  },
+  "devDependencies": {
+    "typescript": "^5.3.0",
+    "ts-node": "^10.9.0",
+    "@types/node": "^20.0.0"
+  }
+}
